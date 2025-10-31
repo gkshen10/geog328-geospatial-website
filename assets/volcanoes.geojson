@@ -1,0 +1,485 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "El Altar / Kapak Urku",
+        "elevation_m": 5405,
+        "last_eruption": "Unknown"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.42,
+          -1.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Antisana",
+        "elevation_m": 5753,
+        "last_eruption": "1802"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.14,
+          -0.481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Atacazo",
+        "elevation_m": 4463,
+        "last_eruption": "320 BCE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.617,
+          -0.353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Carihuairazo",
+        "elevation_m": 5018,
+        "last_eruption": "Unknown"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.75,
+          -1.40694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cayambe",
+        "elevation_m": 5790,
+        "last_eruption": "1786"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.986,
+          0.029
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chakana",
+        "elevation_m": 4643,
+        "last_eruption": "1773"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.25,
+          -0.37
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chiles",
+        "elevation_m": 4756,
+        "last_eruption": "1936"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.95083,
+          0.79778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chimborazo",
+        "elevation_m": 6310,
+        "last_eruption": "640 AD \u00b1 500 years"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.8175,
+          -1.46917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Coraz\u00f3n",
+        "elevation_m": 4790,
+        "last_eruption": "Holocene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.72,
+          -0.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cotacachi",
+        "elevation_m": 4944,
+        "last_eruption": "Holocene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.34917,
+          0.36083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cotopaxi",
+        "elevation_m": 5897,
+        "last_eruption": "2023"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.436,
+          -0.677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cuicocha",
+        "elevation_m": 3246,
+        "last_eruption": "950 BCE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.36389,
+          0.30833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cus\u00edn",
+        "elevation_m": 4012,
+        "last_eruption": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.14,
+          0.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Illiniza",
+        "elevation_m": 5248,
+        "last_eruption": "Holocene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.714,
+          -0.659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Imbabura",
+        "elevation_m": 4557,
+        "last_eruption": "Late Pleistocene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.18,
+          0.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Licto",
+        "elevation_m": 3336,
+        "last_eruption": "Holocene-Pleistocene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.613,
+          -1.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mojanda",
+        "elevation_m": 4263,
+        "last_eruption": "Holocene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.27,
+          0.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pan de Azucar",
+        "elevation_m": 3482,
+        "last_eruption": "Holocene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.72,
+          -0.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pasochoa",
+        "elevation_m": 4200,
+        "last_eruption": "Extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.48,
+          -0.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Guagua Pichincha",
+        "elevation_m": 4784,
+        "last_eruption": "2004"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.598,
+          -0.171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pululagua",
+        "elevation_m": 3356,
+        "last_eruption": "467 BCE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.463,
+          0.038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Quilinda\u00f1a",
+        "elevation_m": 4823,
+        "last_eruption": "200,000 BP"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.329,
+          -0.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Quilotoa",
+        "elevation_m": 3914,
+        "last_eruption": "1797"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.9,
+          -0.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Reventador",
+        "elevation_m": 3562,
+        "last_eruption": "2009\u20132021 (ongoing)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.65,
+          -0.007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rumi\u00f1awi",
+        "elevation_m": 4721,
+        "last_eruption": "Unknown"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.53333,
+          -0.63333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sangay",
+        "elevation_m": 5188,
+        "last_eruption": "2020"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.34,
+          -2.03
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sincholagua",
+        "elevation_m": 4873,
+        "last_eruption": "1877"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.3665806,
+          -0.5457944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Soche",
+        "elevation_m": 3955,
+        "last_eruption": "6650 BCE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.58,
+          0.552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sumaco",
+        "elevation_m": 3990,
+        "last_eruption": "1933"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.62,
+          -0.53
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tulabug",
+        "elevation_m": 3336,
+        "last_eruption": "Holocene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.613,
+          -1.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tungurahua",
+        "elevation_m": 5023,
+        "last_eruption": "2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.442,
+          -1.467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yanaurcu",
+        "elevation_m": 4535,
+        "last_eruption": "60,600 \u00b1 20,000 years ago"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.33389,
+          0.49849
+        ]
+      }
+    }
+  ]
+}
